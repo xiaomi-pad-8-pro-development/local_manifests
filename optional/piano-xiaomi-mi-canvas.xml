@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Optional, needs piano.xml: Mi Canvas. -->
+<manifest>
+  <project name="android_xiaomi_piano-xiaomi-mi-canvas" path="vendor/xiaomi/piano-xiaomi-mi-canvas" remote="piano" />
+</manifest>
