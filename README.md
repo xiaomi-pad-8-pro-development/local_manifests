@@ -10,7 +10,12 @@ git clone https://github.com/xiaomi-pad-8-pro-development/local_manifests -b sev
 repo sync
 ```
 
-`piano.xml` has the required trees. For extras, copy files from `optional/` next to it:
+Keep both top-level XML files. `piano.xml` provides the device trees and
+`piano-patches.xml` provides the PAL extensions used by the Global audio HAL.
+If you previously copied the optional patches manifest, keep only one
+top-level copy. Source `build/envsetup.sh` again after syncing.
+
+Copy any desired extras from `optional/` alongside the two manifests.
 
 | File | Adds |
 | --- | --- |
@@ -19,4 +24,4 @@ repo sync
 | `piano-xiaomi-camera.xml` | Xiaomi camera |
 | `piano-xiaomi-notes.xml` | Xiaomi Notes |
 | `piano-aosp-notes.xml` | AOSP Notes |
-| `piano-patches.xml` | ROM patches |
+| `piano-xiaomi-mi-canvas.xml` | Mi Canvas |
